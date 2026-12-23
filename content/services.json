@@ -1,0 +1,44 @@
+{
+  "services": [
+    {
+      "heading": "printing",
+      "text": "High quality, high resolution printing onto a variety of media — including canvas — using large format, photo-quality Epson printers and inks.",
+      "tags": [
+        "Canvas prints",
+        "Artist grade giclée",
+        "Large format"
+      ],
+      "image": "img/printing.jpg"
+    },
+    {
+      "heading": "framing",
+      "text": "Bespoke framing made in our workshop, using conservation-grade materials. Whether it's a family photograph or a limited edition print, we treat every piece with care.",
+      "tags": [
+        "Bespoke frames",
+        "Conservation framing",
+        "Float mounting"
+      ],
+      "image": "img/framing.jpg"
+    },
+    {
+      "heading": "expertise",
+      "text": "Over thirty years of experience framing for collectors, galleries, and independent artists. We'll guide you through every choice — frame, mount, glazing — to get it right.",
+      "tags": [
+        "Artist editions",
+        "UV glazing",
+        "Exhibition runs"
+      ],
+      "image": "img/expertise.jpg"
+    },
+    {
+      "heading": "for artists",
+      "text": "Bespoke framing made in our workshop, using conservation-grade materials. Whether it's a family photograph or a limited edition print, we treat every piece with care.",
+      "tags": [
+        "Bespoke frames",
+        "Conservation framing",
+        "Float mounting"
+      ],
+      "image": "img/artists.jpg"
+    }
+  ]
+}

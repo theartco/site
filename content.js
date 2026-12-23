@@ -35,7 +35,7 @@
     'our-work': d => {
       const photos = (d.photos || []).filter(p => p.image).slice(0, 5);
       if (photos.length) $('.work-grid').innerHTML = photos.map(p =>
-  `<a class="work-item" href="${esc(p.link || 'https://instagram.com/theartco')}" target="_blank" rel="noopener">${img(p.image, p.alt)}</a>`).join('');
+  `<a class="work-item" href="${esc(p.link || 'https://instagram.com/the_art_company_uk')}" target="_blank" rel="noopener">${img(p.image, p.alt)}</a>`).join('');
     },
     'contact': d => {
       $('footer address').innerHTML = lines(d.address);

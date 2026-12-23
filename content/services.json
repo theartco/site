@@ -2,41 +2,43 @@
   "services": [
     {
       "heading": "printing",
-      "text": "High quality, high resolution printing onto a variety of media — including canvas — using large format, photo-quality Epson printers and inks.",
+      "text": "We offer in-house inkjet and fine art giclée printing onto a variety of media.\n\nFrom lustre photographic prints and archival cotton rag fine art prints to custom canvases; we can print exactly what you need using our industry standard large format Epson printers.",
       "tags": [
         "Canvas prints",
-        "Artist grade giclée",
-        "Large format"
+        "Photographic Prints",
+        "Archival quality giclée printing",
+        "Up to 1 metre x 1.5 metres (40\" x 60\")"
       ],
       "image": "img/printing.jpg"
     },
     {
       "heading": "framing",
-      "text": "Bespoke framing made in our workshop, using conservation-grade materials. Whether it's a family photograph or a limited edition print, we treat every piece with care.",
+      "text": "All of our frames are bespoke made to order right here in our workshop, using conservation grade materials and to conservation standards.\n\nWhether it's a family photo, an original oil painting or an item of memorabilia, we treat every item with utmost care.",
       "tags": [
-        "Bespoke frames",
-        "Conservation framing",
-        "Float mounting"
+        "Custom framing",
+        "Archival quality",
+        "Originals, prints and memorabilia"
       ],
       "image": "img/framing.jpg"
     },
     {
       "heading": "expertise",
-      "text": "Over thirty years of experience framing for collectors, galleries, and independent artists. We'll guide you through every choice — frame, mount, glazing — to get it right.",
+      "text": "With nearly twenty years of experience framing for galleries, collectors, and artists; our staff also bring a wealth of experience from other creative and technical backgrounds too.\n\nWe offer guidance through the whole process. Printing, mounting, frame choices, glazing, to make sure every aspect is exactly right for you.",
       "tags": [
-        "Artist editions",
-        "UV glazing",
-        "Exhibition runs"
+        "For artists",
+        "For exhibitions",
+        "For your office",
+        "For your home"
       ],
       "image": "img/expertise.jpg"
     },
     {
       "heading": "for artists",
-      "text": "Bespoke framing made in our workshop, using conservation-grade materials. Whether it's a family photograph or a limited edition print, we treat every piece with care.",
+      "text": "We can create digital versions of your original artworks, giving you the ability to create fine art limited edition giclee print runs for your collectors.\n\nWhether it's a new series you're working on or your first foray into the art world, we can help you every step of the way. Editions, printing, framing, conservation.",
       "tags": [
-        "Bespoke frames",
-        "Conservation framing",
-        "Float mounting"
+        "Digital versions",
+        "Giclée printing",
+        "Conservation framing"
       ],
       "image": "img/artists.jpg"
     }

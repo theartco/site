@@ -50,6 +50,7 @@ content:
         fields:
           - { name: image, label: Photo, type: image }
           - { name: alt, label: Describe the photo, type: string }
+          - { name: link, label: Instagram post link (optional), type: string }
   - name: contact
     label: Contact and hours
     type: file

@@ -1,3 +1,24 @@
 {
-  "photos": []
+  "photos": [
+    {
+      "image": "img/DSC_1391.JPG",
+      "alt": "Detail of Large Classical Frame"
+    },
+    {
+      "image": "img/PXL_20251212_213328546.jpg",
+      "alt": "Finished Frames in Situe"
+    },
+    {
+      "image": "img/photo_2026-08-04_10-57-57.jpg",
+      "alt": "Artwork by Cassandra Downs"
+    },
+    {
+      "image": "img/IMG_20201010_143828.jpg",
+      "alt": "Exhibition Framing for Artist Sarah Maple"
+    },
+    {
+      "image": "img/photo_2025-08-06_18-02-03.jpg",
+      "alt": "Frame with Linen, Gold and Walnut."
+    }
+  ]
 }

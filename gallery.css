@@ -48,3 +48,18 @@
   .gallery-item:hover figcaption,
   .gallery-item:focus-within figcaption { opacity: 1; }
 }
+
+/* Make the whole photo the link */
+.gallery-item figcaption {
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 14px;
+}
+.gallery-item figcaption a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}

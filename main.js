@@ -16,10 +16,10 @@ document.querySelector('.nav-mobile-toggle').addEventListener('click', () => {
   }
 });
 
-/* Animations start once the markdown content is in place */
-window.contentReady.then(() => {
-  const words = window.heroWords || ['framing.', 'printing.', 'expertise.'];
+/* Animations */
+{
   const el = document.getElementById('typewriter');
+  const words = JSON.parse(el.dataset.words);
   let w = 0, c = 0, deleting = false;
   (function tick() {
     const word = words[w];
@@ -46,4 +46,4 @@ window.contentReady.then(() => {
       observer.observe(child);
     });
   });
-});
+}

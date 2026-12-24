@@ -63,3 +63,7 @@
   position: absolute;
   inset: 0;
 }
+
+@media (hover: none) {
+  .gallery-item figcaption { opacity: 0; }
+}

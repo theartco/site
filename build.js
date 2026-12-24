@@ -51,10 +51,11 @@ const page = fs.readFileSync('template.html', 'utf8').replace(/\{\{(\w+)\}\}/g, 
   return values[key];
 });
 
-
+// Gallery page: same head, header and footer as the home page
 const shots = (read('gallery').photos || []).filter(p => p.image);
 const tiles = shots.length
-  ? shots.map(p => `<figure class="gallery-item">${img(p.image, p.alt)}</figure>`)
+  ? shots.map(p => `<figure class="gallery-item">${img(p.image, p.alt)}${/^https:\/\/(www\.)?instagram\.com\//.test(p.link || '')
+      ? `<figcaption><a href="${esc(p.link.trim())}" target="_blank" rel="noopener">view on Instagram →</a></figcaption>` : ''}</figure>`)
   : [260, 180, 320, 220, 200, 300, 240, 340, 190, 280, 230, 210].map((h, i) =>
       `<figure class="gallery-item wc${i % 5 + 1}" style="height:${h}px"></figure>`);
 
@@ -63,7 +64,7 @@ const part = pattern => {
   if (!found) throw new Error(`Gallery: could not find ${pattern} in template.html`);
   return found[0];
 };
-
+// Links to home page sections need to point back to the home page
 const homeLinks = html => html.replace(/href="#(services|how|work)"/g, 'href="/#$1"').replace(/href="#"/g, 'href="/"');
 
 const galleryPage = `<!DOCTYPE html>

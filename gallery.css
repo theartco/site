@@ -17,3 +17,7 @@
   .gallery { columns: 2; column-gap: 10px; }
   .gallery-item { margin-bottom: 10px; }
 }
+
+.gallery-item figcaption { padding: 8px 2px 4px; font-size: 13px; }
+.gallery-item figcaption a { color: var(--mid); text-decoration: none; }
+.gallery-item figcaption a:hover { color: var(--red); }

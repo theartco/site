@@ -49,6 +49,7 @@ content:
         list: true
         fields:
           - { name: image, label: Photo, type: image }
+          - { name: link, label: Instagram post link (optional), type: string }
           - { name: alt, label: Describe the photo, type: string }
 
   - name: contact

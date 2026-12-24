@@ -1,1 +1,19 @@
-{ "photos": [] }
+{
+  "photos": [
+    {
+      "image": "img/DSC_1391.JPG"
+    },
+    {
+      "image": "img/PXL_20251212_213328546.jpg"
+    },
+    {
+      "image": "img/photo_2026-08-04_10-57-57.jpg"
+    },
+    {
+      "image": "img/IMG_20201010_143828.jpg"
+    },
+    {
+      "image": "img/photo_2025-08-06_18-02-03.jpg"
+    }
+  ]
+}

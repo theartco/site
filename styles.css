@@ -466,3 +466,17 @@ footer address,
   }
   .to-top.show { opacity: 1; visibility: visible; }
 }
+
+@media (max-width: 768px) {
+  .step-item:nth-child(-n+3)::before {
+    content: '';
+    position: absolute;
+    top: 20px;
+    height: 1px;
+    background: #e0ddd7;
+    z-index: -1;
+  }
+  .step-item:nth-child(1)::before { left: 50%; width: calc(100% + 32px); }
+  .step-item:nth-child(2)::before { left: 50%; right: -24px; }
+  .step-item:nth-child(3)::before { left: -24px; width: calc(150% + 56px); }
+}

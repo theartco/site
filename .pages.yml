@@ -38,19 +38,19 @@ content:
         fields:
           - { name: title, label: Title, type: string }
           - { name: text, label: Description, type: text }
-  - name: work
-    label: Our work
+  - name: gallery
+    label: Gallery
     type: file
-    path: content/our-work.json
+    path: content/gallery.json
     fields:
       - name: photos
-        label: Photos (first five are shown, fewer on small screens)
+        label: Gallery photos (newest at the top of the list)
         type: object
         list: true
         fields:
           - { name: image, label: Photo, type: image }
           - { name: alt, label: Describe the photo, type: string }
-          - { name: link, label: Instagram post link (optional), type: string }
+
   - name: contact
     label: Contact and hours
     type: file

@@ -7,7 +7,8 @@ const lines = s => esc(s).replace(/\r?\n/g, '<br>');
 const img = (src, alt) => src ? `<img src="${esc(src)}" alt="${esc(alt)}">` : '';
 
 const hero = read('hero'), contact = read('contact');
-const photos = (read('our-work').photos || []).filter(p => p.image).slice(0, 5);
+// The home page shows the first five gallery photos
+const photos = (read('gallery').photos || []).filter(p => p.image).slice(0, 5);
 
 const values = {
   headline: esc(hero.headline),
@@ -33,7 +34,7 @@ const values = {
     </div>`).join(''),
 
   work: photos.length
-    ? photos.map(p => `<a class="work-item" href="${esc(p.link || 'https://instagram.com/theartco')}" target="_blank" rel="noopener">${img(p.image, p.alt)}</a>`).join('')
+    ? photos.map(p => `<a class="work-item" href="/gallery.html">${img(p.image, p.alt)}</a>`).join('')
     : [1, 2, 3, 4, 5].map(n => `<div class="work-item wc${n}"></div>`).join(''),
 
   address: lines(contact.address),
@@ -50,8 +51,38 @@ const page = fs.readFileSync('template.html', 'utf8').replace(/\{\{(\w+)\}\}/g, 
   return values[key];
 });
 
+
+const shots = (read('gallery').photos || []).filter(p => p.image);
+const tiles = shots.length
+  ? shots.map(p => `<figure class="gallery-item">${img(p.image, p.alt)}</figure>`)
+  : [260, 180, 320, 220, 200, 300, 240, 340, 190, 280, 230, 210].map((h, i) =>
+      `<figure class="gallery-item wc${i % 5 + 1}" style="height:${h}px"></figure>`);
+
+const part = pattern => {
+  const found = page.match(pattern);
+  if (!found) throw new Error(`Gallery: could not find ${pattern} in template.html`);
+  return found[0];
+};
+
+const homeLinks = html => html.replace(/href="#(services|how|work)"/g, 'href="/#$1"').replace(/href="#"/g, 'href="/"');
+
+const galleryPage = `<!DOCTYPE html>
+<html lang="en">
+${part(/<head>[\s\S]*?<\/head>/)
+  .replace(/<title>.*?<\/title>/, '<title>Gallery | the art company</title>')
+  .replace('</head>', '<link rel="stylesheet" href="gallery.css">\n</head>')}
+<body>
+${homeLinks(part(/<nav>[\s\S]*?<\/nav>/))}
+${fs.readFileSync('gallery.template.html', 'utf8').replace('{{gallery}}', () => tiles.join(''))}
+${homeLinks(part(/<footer[\s\S]*?(?=<script)/))}
+<script src="main.js"></script>
+<script src="gallery.js"></script>
+</body>
+</html>`;
+
 fs.rmSync('dist', { recursive: true, force: true });
 fs.mkdirSync('dist');
 fs.writeFileSync('dist/index.html', page);
-for (const item of ['styles.css', 'main.js', 'img']) fs.cpSync(item, `dist/${item}`, { recursive: true });
+fs.writeFileSync('dist/gallery.html', galleryPage);
+for (const item of ['styles.css', 'main.js', 'gallery.css', 'gallery.js', 'img']) fs.cpSync(item, `dist/${item}`, { recursive: true });
 console.log('Site built into dist/');

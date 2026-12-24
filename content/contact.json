@@ -1,5 +1,6 @@
 {
-  "address": "Unit 4, Space Business Centre\nMolly Millars Lane\nWokingham, Berkshire\nRG41 2PQ\n\nVAT no: GB 438 2391 84",
+  "address": "Unit 4, Space Business Centre\nMolly Millars Lane\nWokingham, Berkshire\nRG41 2PQ",
+  "vat": "VAT no: GB 438 2391 84",
   "hours": "Mon 10am–5pm\nTue 10am–5pm\nWed 10am–5pm\nThu 10am–5pm\nFri 10am–5pm\nClosed Weekends & Bank Holidays",
   "email": "info@theartco.net",
   "phone": "07835 769 319",

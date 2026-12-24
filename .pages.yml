@@ -57,6 +57,7 @@ content:
     path: content/contact.json
     fields:
       - { name: address, label: Address, type: text }
+      - { name: vat, label: VAT number, type: string }
       - { name: hours, label: Opening hours, type: text }
       - { name: email, label: Email, type: string }
       - { name: phone, label: Phone, type: string }

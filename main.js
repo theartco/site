@@ -5,16 +5,17 @@ const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 10);
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
-document.querySelector('.nav-mobile-toggle').addEventListener('click', () => {
-  const ul = document.querySelector('nav ul');
-  const cta = document.querySelector('nav .nav-cta');
-  if (ul.style.display === 'flex') {
-    ul.style.display = ''; cta.style.display = '';
-  } else {
-    ul.style.cssText = 'display:flex;flex-direction:column;position:absolute;top:72px;left:0;right:0;background:#fff;padding:24px 32px;gap:20px;border-bottom:1px solid #e8e5df;z-index:99';
-    cta.style.cssText = 'display:block;position:absolute;top:calc(72px + 170px);left:32px;z-index:99';
-  }
-});
+/* Mobile menu */
+const toggle = document.querySelector('.nav-mobile-toggle');
+const setMenu = open => {
+  nav.classList.toggle('open', open);
+  toggle.setAttribute('aria-expanded', open);
+};
+toggle.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+// Close on a menu link, a tap on the dark layer, Escape, or a wider screen
+nav.addEventListener('click', e => { if (e.target === nav || e.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+window.matchMedia('(min-width: 769px)').addEventListener('change', () => setMenu(false));
 
 /* Animations */
 {

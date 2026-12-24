@@ -37,6 +37,7 @@ const values = {
     : [1, 2, 3, 4, 5].map(n => `<div class="work-item wc${n}"></div>`).join(''),
 
   address: lines(contact.address),
+  vat: contact.vat ? `<p class="footer-vat">VAT no: ${esc(contact.vat)}</p>` : '',
   hours: lines(contact.hours),
   email: esc(contact.email),
   phone: esc(contact.phone),

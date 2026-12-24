@@ -48,3 +48,14 @@ window.matchMedia('(min-width: 769px)').addEventListener('change', () => setMenu
     });
   });
 }
+
+const toTop = document.querySelector('.to-top');
+let lastY = window.scrollY;
+
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  if (y !== lastY) toTop.classList.toggle('show', y > lastY && y > 300);
+  lastY = y;
+}, { passive: true });
+
+toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
